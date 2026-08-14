@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <title>For You 💕</title>
+</head>
+
+<body>
+  <!-- Floating hearts background -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- Sparkle particles -->
+  <canvas id="sparkleCanvas"></canvas>
+
+  <!-- Main content -->
+  <div class="container">
+    <p class="subtitle">look who's beautiful today ✨</p>
+
+    <!-- Ring light wrapper -->
+    <div class="mirror-wrap" id="mirrorWrap">
+      <button class="btn" id="mirrorBtn">
+        <video class="cam" autoplay="" playsinline=""></video>
+        <div class="btn-overlay"></div>
+        <span class="btn-label">Mirror 🪞</span>
+        <span class="btn-text" id="complimentText"></span>
+        <div class="heart-burst" id="heartBurst"></div>
+      </button>
+    </div>
+
+    <div class="mirror-controls">
+      <button class="ring-toggle" id="ringToggle" title="Toggle ring light">
+        <span class="ring-icon">💡</span>
+        <span class="ring-label">Ring Light</span>
+      </button>
+      <p class="hint-text" id="hintText">tap for a surprise 💕</p>
+    </div>
+  </div>
+
+  <!-- Message modal -->
+  <div class="message-modal" id="messageModal">
+    <div class="modal-inner">
+      <div class="modal-hearts">💕</div>
+      <h2 class="modal-title">Hey, you.</h2>
+      <p class="modal-body">
+        Every time I look at you,<br>
+        I see the most beautiful person<br>
+        in the whole world. 🌸
+      </p>
+      <p class="modal-signature">— someone who thinks you're everything 💌</p>
+      <button class="modal-close" id="modalClose">close ✕</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+
+
+</body></html>
